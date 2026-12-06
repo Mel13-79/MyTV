@@ -5,5 +5,8 @@
   "server": {
     "url": "https://my-tv-pi-ten.vercel.app",
     "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
   }
 }
